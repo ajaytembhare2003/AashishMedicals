@@ -12,18 +12,16 @@ if (close) {
   });
 }
 
-const currentPage = window.location.pathname.split("/").pop() || "index.html";
+// Highlight the current page: works on localhost and Netlify
+const getPageName = path =>
+  path.split("/").pop().replace(".html", "").toLowerCase() || "index";
+
+const currentPage = getPageName(window.location.pathname);
 
 document.querySelectorAll("#navbar li a").forEach(link => {
-  const linkPage = link.getAttribute("href");
-
-  if (linkPage === currentPage) {
-    link.classList.add("active");
-  } else {
-    link.classList.remove("active");
-  }
+  const linkPage = getPageName(link.getAttribute("href"));
+  link.classList.toggle("active", linkPage === currentPage);
 });
-
 
 
 

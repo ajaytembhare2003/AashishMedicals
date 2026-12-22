@@ -1,0 +1,57 @@
+[
+    {
+    "image": "images/Products/zerodol.jpg",
+    "brand": "Ipca Laboratories Ltd",
+    "name": "Zerodol 100 Tablet",
+    "price": "73.90"
+  },
+  {
+    "image": "images/Products/volini.jpg",
+    "brand": "Sun Pharmaceutical Industries Ltd",
+    "name": "Volini Pain Relief Gel (30g)",
+    "price": "176.00"
+  },
+  {
+    "image": "images/Products/combiflame.jpg",
+    "brand": "Sanofi Consumer Healthcare India Ltd",
+    "name": "Combiflam Tablet",
+    "price": "63.19"
+  },
+  {
+    "image": "images/Products/omez.jpg",
+    "brand": "Dr. Reddy's Laboratories Ltd",
+    "name": "Omez 20mg Capsule",
+    "price": "61.00"
+  },
+  {
+    "image": "images/Products/montair.jpg",
+    "brand": "Cipla Ltd",
+    "name": "Montair LC Tablet",
+    "price": "419.79"
+  },
+  {
+    "image": "images/Products/becasoule.jpg",
+    "brand": "Pfizer Ltd",
+    "name": "Becosules Z Capsule",
+    "price": "69.23"
+  },
+  {
+    "image": "images/Products/dplo-625.jpg",
+     "brand": "Micro Labs Ltd",
+    "name": "Dolo 650 Tablet",
+    "price": "32.00"
+  },
+  {
+    "image": "images/Products/liv52ds.jpg",
+    "brand": "Himalaya Wellness Company",
+    "name": "Liv.52 DS Syrup 200ml",
+    "price": "225.00"
+  },
+  {
+    "image": "images/Products/limcee.jpg",
+    "brand": "Abbott India Ltd",
+    "name": "Limcee Chewable Tablet",
+    "price": "24.84"
+  }
+  
+]
